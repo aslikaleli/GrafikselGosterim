@@ -1,0 +1,16 @@
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\bin\Debug\net8.0-windows\Grafik İşlemleri.exe
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\bin\Debug\net8.0-windows\Grafik İşlemleri.deps.json
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\bin\Debug\net8.0-windows\Grafik İşlemleri.runtimeconfig.json
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\bin\Debug\net8.0-windows\Grafik İşlemleri.dll
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\bin\Debug\net8.0-windows\Grafik İşlemleri.pdb
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik_İşlemleri.Form1.resources
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik İşlemleri.csproj.GenerateResource.cache
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik İşlemleri.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik İşlemleri.AssemblyInfoInputs.cache
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik İşlemleri.AssemblyInfo.cs
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik İşlemleri.csproj.CoreCompileInputs.cache
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik İşlemleri.dll
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\refint\Grafik İşlemleri.dll
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik İşlemleri.pdb
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\Grafik İşlemleri.genruntimeconfig.cache
+C:\Users\aslik\OneDrive\Masaüstü\Grafik İşlemleri\Grafik İşlemleri\obj\Debug\net8.0-windows\ref\Grafik İşlemleri.dll
